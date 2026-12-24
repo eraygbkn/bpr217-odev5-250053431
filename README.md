@@ -12,4 +12,9 @@
 - Program: bilgisayar programcılığı
 - GitHub Kullanıcı Adı:eraygbkn
 - GitHub Repo Linki:https://github.com/eraygbkn/BPR217-Odev5-250053431
-- çalıştırmak için maini çalıştırmanız yeterlidir. main içerisinde gerekli testler yapılmıştır.
+- Çalıştırmak için proje kökünde aşağıdaki komutları kullanın:
+
+```bat
+javac -encoding UTF-8 -d out src/*.java src/model/*.java src/depo/*.java src/servis/*.java
+java -Dfile.encoding=UTF-8 -cp out Main
+```
