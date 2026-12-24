@@ -7,8 +7,9 @@
 - Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
 - Ödev No: 5
 - Ödev Adı: Lambda, Record ve Dosyalarla Kalıcı Veri
-- Öğrenci Adı Soyadı:
-- Öğrenci No:
-- Program:
-- GitHub Kullanıcı Adı:
-- GitHub Repo Linki:
+- Öğrenci Adı Soyadı: eray göğebakan
+- Öğrenci No:250053431
+- Program: bilgisayar programcılığı
+- GitHub Kullanıcı Adı:eraygbkn
+- GitHub Repo Linki:https://github.com/eraygbkn/BPR217-Odev5-250053431
+- çalıştırmak için maini çalıştırmanız yeterlidir. main içerisinde gerekli testler yapılmıştır.
